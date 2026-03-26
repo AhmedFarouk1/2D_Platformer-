@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 861802c39dada1243be12566e4262439
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151055
+  packageName: Platformer Microgame
+  packageVersion: 4.0
+  assetPath: Assets/Scenes/SampleScene.unity
+  uploadId: 857006
